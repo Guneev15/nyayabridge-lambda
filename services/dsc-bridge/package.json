@@ -1,0 +1,14 @@
+{
+  "name": "nyayabridge-dsc-bridge",
+  "version": "0.1.0",
+  "type": "module",
+  "private": true,
+  "description": "Node.js internal microservice for DSC / e-Sign digest verification and PKCS#7 challenge flows.",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
